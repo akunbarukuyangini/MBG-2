@@ -6,33 +6,33 @@
 // ============================================================
 const data = {
   unit: "SPPG Ciparay Dua — Majalengka",
-  date: "Kamis, 26 November 2026",
-  menuTitleHTML: "<span>Telur Ceplok Balado</span>",
+  date: "Selasa, 01 Desember 2026",
+  menuTitleHTML: "<span>Telur Rica Kemangi</span>",
   portions: {
     besar: {
       photo: "foto-porsi-besar.jpg",
       items: [
-        {name:"Nasi Putih", price:"Rp.950"},
-        {name:"Telur Ceplok Balado", price:"Rp.2.980"},
-        {name:"Tempe Mendoan", price:"Rp.920"},
-        {name:"Tumis Buncis, Kol", price:"Rp.1.325"},
-        {name:"Apel", price:"Rp.3.250"},
+        {name:"Nasi Putih", price:"Rp.1.010"},
+        {name:"Telur Rica Kemangi", price:"Rp.2.950"},
+        {name:"Tempe Goreng", price:"Rp.810"},
+        {name:"Capcay", price:"Rp.1.320"},
+        {name:"Anggur", price:"Rp.3.425"},
       ],
-      nutrition:{karbohidrat:"89.36 g", protein:"18.38 g", lemak:"17.21 g", serat:"4.34 g", energi:"582.4 kkal"}
+      nutrition:{karbohidrat:"76.33 g", protein:"23.93 g", lemak:"18.42 g", serat:"18.42 g", energi:"566.5 kkal"}
     },
     kecil: {
       photo: "foto-porsi-kecil.jpg",
       items: [
-        {name:"Nasi Putih", price:"Rp.644"},
-        {name:"Telur Ceplok Balado", price:"Rp.2.980"},
-        {name:"Tempe Mendoan", price:"Rp.920"},
-        {name:"Tumis Buncis, Kol", price:"Rp.990"},
-        {name:"Apel", price:"Rp.3.250"},
+        {name:"Nasi Putih", price:"Rp.755"},
+        {name:"Telur Rica Kemangi", price:"Rp.2.950"},
+        {name:"Tempe Goreng", price:"Rp.810"},
+        {name:"Capcay", price:"Rp.940"},
+        {name:"Anggur", price:"Rp.2.750"},
       ],
-      nutrition:{karbohidrat:"66.94 g", protein:"16.69 g", lemak:"17 g", serat:"3.89 g", energi:"481.9 kkal"}
+      nutrition:{karbohidrat:"51.876 g", protein:"18.23 g", lemak:"16.233 g", serat:"1.80 g", energi:"426.0 kkal"}
     }
   },
-  totalPorsi: "2.920 Porsi",
+  totalPorsi: "2.422 Porsi",
   recipients: [
       "TPQ Al-Karim",
       "RA Sabilul Chalim",
