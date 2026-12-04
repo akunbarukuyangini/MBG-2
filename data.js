@@ -6,33 +6,33 @@
 // ============================================================
 const data = {
   unit: "SPPG Ciparay Dua — Majalengka",
-  date: "Selasa, 01 Desember 2026",
-  menuTitleHTML: "<span>Telur Rica Kemangi</span>",
+  date: "Jumat, 04 Desember 2026",
+  menuTitleHTML: "<span>Telor Ceplok</span>",
   portions: {
     besar: {
       photo: "foto-porsi-besar.jpg",
       items: [
         {name:"Nasi Putih", price:"Rp.1.010"},
-        {name:"Telur Rica Kemangi", price:"Rp.2.950"},
-        {name:"Tempe Goreng", price:"Rp.810"},
-        {name:"Capcay", price:"Rp.1.320"},
-        {name:"Anggur", price:"Rp.3.425"},
+        {name:"Telor Ceplok", price:"Rp.2.980"},
+        {name:"Semur Tahu", price:"Rp.955"},
+        {name:"Mix Vegetable", price:"Rp.1.425"},
+        {name:"Pear", price:"Rp.3.240"},
       ],
-      nutrition:{karbohidrat:"76.33 g", protein:"23.93 g", lemak:"18.42 g", serat:"18.42 g", energi:"566.5 kkal"}
+      nutrition:{karbohidrat:"87.72 g", protein:"18.91 g", lemak:"17.96 g", serat:"5.28 g", energi:"582.3 kkal"}
     },
     kecil: {
       photo: "foto-porsi-kecil.jpg",
       items: [
         {name:"Nasi Putih", price:"Rp.755"},
-        {name:"Telur Rica Kemangi", price:"Rp.2.950"},
-        {name:"Tempe Goreng", price:"Rp.810"},
-        {name:"Capcay", price:"Rp.940"},
-        {name:"Anggur", price:"Rp.2.750"},
+        {name:"Telor Ceplok", price:"Rp.2.980"},
+        {name:"Semur Tahu", price:"Rp.955"},
+        {name:"Mix Vegetable", price:"Rp.1.020"},
+        {name:"Pear", price:"Rp.3.240"},
       ],
-      nutrition:{karbohidrat:"51.876 g", protein:"18.23 g", lemak:"16.233 g", serat:"1.80 g", energi:"426.0 kkal"}
+      nutrition:{karbohidrat:"64.95 g", protein:"15.55 g", lemak:"16.76 g", serat:"4.63 g", energi:"465.8 kkal"}
     }
   },
-  totalPorsi: "2.422 Porsi",
+  totalPorsi: "2.555 Porsi",
   recipients: [
       "TPQ Al-Karim",
       "RA Sabilul Chalim",
@@ -50,7 +50,6 @@ const data = {
       "SMPN 3 Leuwimunding",
       "MA Nurul Iman",
       "SLB YP Al-Azhar Leuwimunding",
-      "MTS Unggulan Raudlatul Mubtadin",
-      "3B Leuwimunding"
+      "MTS Unggulan Raudlatul Mubtadin"
   ]
 };
