@@ -6,30 +6,30 @@
 // ============================================================
 const data = {
   unit: "SPPG Ciparay Dua — Majalengka",
-  date: "Kamis, 10 Desember 2026",
-  menuTitleHTML: "<span>Telor Ceplok Bumbu Kuning dan Balado</span>",
+  date: "Senin, 14 Desember 2026",
+  menuTitleHTML: "<span>Chicken Katsu</span>",
   portions: {
     besar: {
       photo: "foto-porsi-besar.jpg",
       items: [
         {name:"Nasi Putih", price:"Rp.1.010"},
-        {name:"Telor Ceplok Bumbu Kuning dan Balado", price:"Rp.2.990"},
-        {name:"Tempe Bacem", price:"Rp.920"},
-        {name:"Tumis Labu Siam, Wortel", price:"Rp.1.325"},
-        {name:"Pear", price:"Rp.3.420"},
+        {name:"Chiken Katsu", price:"Rp.3.450"},
+        {name:"Semur Tahu", price:"Rp.910"},
+        {name:"Capcay", price:"Rp.1.425"},
+        {name:"Jeruk Santang", price:"Rp.2.950"},
       ],
-      nutrition:{karbohidrat:"89.46 g", protein:"23.17 g", lemak:"19.63 g", serat:"6.63 g", energi:"620.8 kkal"}
+      nutrition:{karbohidrat:"81.98 g", protein:"21.57 g", lemak:"25.83 g", serat:"2.52 g", energi:"644.1 kkal"}
     },
     kecil: {
       photo: "foto-porsi-kecil.jpg",
       items: [
         {name:"Nasi Putih", price:"Rp.755"},
-        {name:"Telor Ceplok Bumbu Kuning dan Balado", price:"Rp.2.990"},
-        {name:"Tempe Bacem", price:"Rp.920"},
-        {name:"Tumis Labu Siam, Wortel", price:"Rp.1.050"},
-        {name:"Pear", price:"Rp.3.420"},
+        {name:"Chiken Katsu", price:"Rp.3.010"},
+        {name:"Semur Tahu", price:"Rp.910"},
+        {name:"Capcay", price:"Rp.940"},
+        {name:"Jeruk Santang", price:"Rp.2.950"},
       ],
-      nutrition:{karbohidrat:"62.77 g", protein:"17.54 g", lemak:"17.46 g", serat:"5.17 g", energi:"473.2 kkal"}
+      nutrition:{karbohidrat:"57.09 g", protein:"17.49 g", lemak:"21.83 g", serat:"2.01 g", energi:"491.5 kkal"}
     }
   },
   totalPorsi: "2.555 Porsi",
